@@ -1,0 +1,1 @@
+This directory is the default workspace for nanobot-mini v1.0.

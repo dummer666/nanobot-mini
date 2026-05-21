@@ -1,0 +1,10 @@
+{
+  "provider": "openai-compatible",
+  "api_key": "your-api-key",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-chat",
+  "workspace": "./workspace",
+  "session_file": "./session.json",
+  "trace_file": "./trace.json",
+  "max_iterations": 6
+}
